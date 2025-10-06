@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Input CV</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>Formulir CV</h1>
+    <form action="/cv" method="POST">
+      <label>Nama Lengkap:</label>
+      <input type="text" name="nama" required>
+
+      <label>Email:</label>
+      <input type="email" name="email" required>
+
+      <label>Deskripsi Diri:</label>
+      <textarea name="deskripsi" rows="4"></textarea>
+
+      <label>Keahlian:</label>
+      <input type="text" name="keahlian" placeholder="Contoh: Python, HTML, CSS">
+
+      <label>Pengalaman:</label>
+      <textarea name="pengalaman" rows="3"></textarea>
+
+      <button type="submit">Buat CV</button>
+    </form>
+  </div>
+</body>
+</html>
